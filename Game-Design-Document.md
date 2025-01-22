@@ -1,1 +1,1 @@
-_(put GDD here)_
+[Game Design Document](https://docs.google.com/document/d/1JqAk9OHvPkd_1GPAkWt5PoCwHeQfP8ixAFpIFVTXirY/edit?usp=sharing)
